@@ -24,20 +24,13 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Hackolade](https://hackolade.com/)**  
-  **The enterprise standard for polyglot data modeling.** Supports MongoDB, Cosmos DB, Cassandra, Neo4j, and relational databases with visual schema design. **No web version**—desktop only. **Not open source and not free** [citation:11]. Best for enterprises needing multi-model schema design with governance.
-
-- **[Moon Modeler](https://www.datensen.com/)**  
-  **Desktop tool focused on document-oriented databases.** Supports MongoDB, Cosmos DB, and Amazon DocumentDB with visual modeling and aggregate design [citation:11]. **No web version, not open source, not free** [citation:11]. Best for teams standardizing on document databases who want a dedicated desktop modeling tool.
-
-- **[DbSchema](https://dbschema.com/)**  
-  **Visual database designer with reverse-engineering and diagram generation.** Supports relational and some NoSQL databases. **No web version, not open source, not free** [citation:11]. Best for teams wanting a commercial desktop tool with broad database support.
-
-- **[SqlDBM](https://sqldbm.com/)**  
-  **Cloud-based SQL database modeling.** Browser-based ERD design for relational databases with team collaboration. Positioned for organizations wanting a managed modeling platform without desktop installation.
-
-- **[dbdiagram.io](https://dbdiagram.io/)**  
-  **Free database visualizer built on DBML.** **Free tool to help you visualize database diagrams from DBML code** [citation:2][citation:8]. **2.5M DBML docs created via dbdiagram.io and dbdocs.io (as of Feb 2025)** [citation:8]. Positioned for developers wanting a quick, free way to draw ER diagrams from a readable DSL.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[SqlDBM](https://sqldbm.com/)** | Cloud-based SQL database modeling with browser-based ERD design and team collaboration. | Quote-based per user/seat (annual billing; contact sales for exact quote). | **No free forever tier**; demo/trial available upon request through sales. | ~$8.8M est. ARR (~$14M–$17M VC funding, ~40–55 employees) |
+| **[dbdiagram.io](https://dbdiagram.io/)** | Free database visualizer built on DBML; 2.5M+ DBML docs created via dbdiagram.io and dbdocs.io. | **Personal Pro:** $8–$14/month ($96/year billed annually); **Team:** $75/month (3 editors). | **Free forever:** Up to 10 diagrams & doc projects, 1 editor, unlimited viewers, SQL import/export. | ~$4.6M–$5M est. ARR (Holistics; bootstrapped, ~37–70 employees) |
+| **[Hackolade](https://hackolade.com/)** | Enterprise polyglot data modeling for MongoDB, Cosmos DB, Cassandra, Neo4j, and relational DBs (desktop only). | **Professional/Standard:** ~$200/month per dedicated seat (~$2,000/year). | **14-day free trial:** Full evaluation of all features, no credit card required. | Private / Undisclosed (bootstrapped, ~5 direct employees + external engineering) |
+| **[DbSchema](https://dbschema.com/)** | Visual database designer with reverse-engineering and diagram generation for SQL and NoSQL (desktop only). | **Pro Personal:** $19.60/month or $196 one-time; **Pro Business:** $29.40/month or $294 one-time. | **Free forever Community Edition** (live DB diagrams & SQL editor, no saved design models) + **15-day Pro Trial** (all features). | Private / Undisclosed (Wise Coders GmbH; bootstrapped ISV, small core team) |
+| **[Moon Modeler](https://www.datensen.com/)** | Desktop tool focused on document-oriented databases (MongoDB, Cosmos DB, Amazon DocumentDB) with aggregate design. | **Basic:** $99 one-time per user; **Professional:** $169 one-time per user (1 year of updates). | **14-day free trial:** No account/card required; PDF exports have a watermark and HTML reports are masked. | Private / Undisclosed (Datensen / Ideamerit s.r.o.; bootstrapped, ~2–5 employees) |
 
 ## Open-Source GitHub Projects
 
