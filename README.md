@@ -2,7 +2,7 @@
 
 # Awesome-Document-Data-Modeling
 
-# Top Document Data Modeling Ecosystem
+## Top Document Data Modeling Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Schema Design, ERD Visualization & Self-Hosted Modeling Tools*  
