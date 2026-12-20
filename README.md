@@ -45,30 +45,30 @@ The global data modeling tools market is valued at approximately **$0.82 billion
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[ChartDB](https://github.com/chartdb/chartdb)** [![GitHub stars](https://img.shields.io/github/stars/chartdb/chartdb?style=social&color=white)](https://github.com/chartdb/chartdb/stargazers)  
+- **[ChartDB](https://github.com/chartdb/chartdb)** [![GitHub_Stars](https://img.shields.io/github/stars/chartdb/chartdb?style=social&color=white)](https://github.com/chartdb/chartdb/stargazers)  
   **Free, open-source database diagrams editor** that visualizes your database schema with a single smart query—no password or direct DB connection required. Supports PostgreSQL, MySQL, SQLite, SQL Server, MariaDB, and ClickHouse with AI-assisted DDL export.
 
-- **[Liam ERD](https://github.com/liam-hq/liam)** [![GitHub stars](https://img.shields.io/github/stars/liam-hq/liam?style=social&color=white)](https://github.com/liam-hq/liam/stargazers)  
+- **[Liam ERD](https://github.com/liam-hq/liam)** [![GitHub_Stars](https://img.shields.io/github/stars/liam-hq/liam?style=social&color=white)](https://github.com/liam-hq/liam/stargazers)  
   **Modern open-source ERD generator** that automatically builds clean, interactive ER diagrams from PostgreSQL, Prisma, Drizzle, and SQL schemas—designed for fast navigation of large databases.
 
-- **[tbls](https://github.com/k1LoW/tbls)** [![GitHub stars](https://img.shields.io/github/stars/k1LoW/tbls?style=social&color=white)](https://github.com/k1LoW/tbls/stargazers)  
+- **[tbls](https://github.com/k1LoW/tbls)** [![GitHub_Stars](https://img.shields.io/github/stars/k1LoW/tbls?style=social&color=white)](https://github.com/k1LoW/tbls/stargazers)  
   **CI-friendly database documentation tool** written in Go that generates Markdown, ER diagrams, and schema documentation directly from live databases (PostgreSQL, MySQL, SQLite, BigQuery, Snowflake, MongoDB, and more).
 
-- **[SchemaSpy](https://github.com/schemaspy/schemaspy)** [![GitHub stars](https://img.shields.io/github/stars/schemaspy/schemaspy?style=social&color=white)](https://github.com/schemaspy/schemaspy/stargazers)  
+- **[SchemaSpy](https://github.com/schemaspy/schemaspy)** [![GitHub_Stars](https://img.shields.io/github/stars/schemaspy/schemaspy?style=social&color=white)](https://github.com/schemaspy/schemaspy/stargazers)  
   **Classic open-source Java CLI** that analyzes database metadata and generates comprehensive HTML documentation and interactive ER diagrams for relational databases.
 
-- **[DBML (Database Markup Language)](https://github.com/holistics/dbml)** [![GitHub stars](https://img.shields.io/github/stars/holistics/dbml?style=social&color=white)](https://github.com/holistics/dbml/stargazers)  
+- **[DBML (Database Markup Language)](https://github.com/holistics/dbml)** [![GitHub_Stars](https://img.shields.io/github/stars/holistics/dbml?style=social&color=white)](https://github.com/holistics/dbml/stargazers)  
   **The most widely adopted open-source DSL for database schema definition.** Simple, consistent, and human-readable syntax with a CLI and JS library to convert between DBML and SQL DDL.
 
-- **[Azimutt](https://github.com/azimuttapp/azimutt)** [![GitHub stars](https://img.shields.io/github/stars/azimuttapp/azimutt?style=social&color=white)](https://github.com/azimuttapp/azimutt/stargazers)  
+- **[Azimutt](https://github.com/azimuttapp/azimutt)** [![GitHub_Stars](https://img.shields.io/github/stars/azimuttapp/azimutt?style=social&color=white)](https://github.com/azimuttapp/azimutt/stargazers)  
   **Open-source ERD explorer built for large, complex databases** (1,000+ tables), supporting SQL, JSON, Prisma, and live database introspection with schema analysis.
 
-- **[DBerd](https://github.com/holydocs/dberd)** [![GitHub stars](https://img.shields.io/github/stars/holydocs/dberd?style=social&color=white)](https://github.com/holydocs/dberd/stargazers)  
+- **[DBerd](https://github.com/holydocs/dberd)** [![GitHub_Stars](https://img.shields.io/github/stars/holydocs/dberd?style=social&color=white)](https://github.com/holydocs/dberd/stargazers)  
   **Extensible Go library and CLI** that extracts database schemas (PostgreSQL, MySQL, CockroachDB, ClickHouse, **MongoDB**) and generates diagrams in D2, PlantUML, Mermaid, and JSON.
 
-- **[WizERD](https://github.com/Pork0594/WizERD)** [![GitHub stars](https://img.shields.io/github/stars/Pork0594/WizERD?style=social&color=white)](https://github.com/Pork0594/WizERD/stargazers)  
+- **[WizERD](https://github.com/Pork0594/WizERD)** [![GitHub_Stars](https://img.shields.io/github/stars/Pork0594/WizERD?style=social&color=white)](https://github.com/Pork0594/WizERD/stargazers)  
   **CI-friendly open-source ERD generator** for PostgreSQL schema dumps using the **ELK layout engine** for zero-overlap orthogonal edges and 13 built-in themes.
 
 ### 📦 Additional Open-Source & CLI Tools
